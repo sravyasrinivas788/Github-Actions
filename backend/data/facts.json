@@ -1,0 +1,21 @@
+{
+  "full_name": "Shambuni Sravyasri",
+  "name": "Sravyasri",
+  "current_role": "AI Engineer",
+  "location": "Hyderabad, India",
+  "email": "shambunisravyasri@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/sravyasri-shambuni-4a3203233/",
+  "specialties": [
+    "RAG Development",
+    "AI Automation",
+    "MLOps"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "CBIT",
+      "year": "2025"
+    }
+  ]
+}
